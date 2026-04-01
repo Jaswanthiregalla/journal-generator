@@ -66,7 +66,7 @@ cd journal-generator/backend
 source venv/bin/activate
 uvicorn main:app --reload --port 8000
 
-To verify it's running, open a new terminal tab and run:
+To verify it's running, open a new terminal tab and run this:
 
 http://localhost:8000/health
 
